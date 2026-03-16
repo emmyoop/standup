@@ -1,0 +1,47 @@
+{
+  "poll_interval_seconds": 30,
+  "dashboard_port": 9842,
+  "calendar": {
+    "enabled": true,
+    "app": "Calendar",
+    "calendars": [],
+    "busy_event_keywords": [
+      "meeting",
+      "call",
+      "sync",
+      "1:1",
+      "zoom",
+      "teams"
+    ]
+  },
+  "timed_reminders": [
+    {
+      "id": "stand-cycle",
+      "label": "Stand cycle",
+      "enabled": true,
+      "skip_during_meetings": true,
+      "work_seconds": 3000,
+      "stand_seconds": 600,
+      "stand_message": "Time to stand up.",
+      "sit_message": "You can sit down again."
+    }
+  ],
+  "milestone_reminders": [
+    {
+      "id": "drink-water",
+      "label": "Drink water",
+      "enabled": true,
+      "message": "Drink some water.",
+      "after_completed_stand_sessions": 2,
+      "cooldown_sessions": 2
+    },
+    {
+      "id": "pushups",
+      "label": "Pushups",
+      "enabled": true,
+      "message": "Do 10 pushups.",
+      "after_completed_stand_sessions": 4,
+      "cooldown_sessions": 4
+    }
+  ]
+}
